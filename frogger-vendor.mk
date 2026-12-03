@@ -324,6 +324,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/frogger/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
     vendor/nothing/frogger/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/nothing/frogger/proprietary/vendor/etc/init/vendor.dpmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dpmd.rc \
+    vendor/nothing/frogger/proprietary/vendor/etc/init/vendor.noth.hardware.camera-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.camera-service.rc \
     vendor/nothing/frogger/proprietary/vendor/etc/init/vendor.noth.hardware.charge-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.charge-service.rc \
     vendor/nothing/frogger/proprietary/vendor/etc/init/vendor.noth.hardware.sensor.sensor_extension-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.sensor.sensor_extension-service.rc \
     vendor/nothing/frogger/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
@@ -898,11 +899,15 @@ PRODUCT_PACKAGES += \
     libagmclient \
     libaidenoiser \
     libaidenoiserv2 \
+    libaipasserbysegmentation.arcsoft \
+    libaiphotoeraser.arcsoft \
     libar-acdb \
     libar-gpr \
     libar-gsl \
     libar-pal \
     libarc.ion \
+    libarcsoft_Anti_EyeGlass_Reflection \
+    libarcsoft_Anti_Glass_Reflection \
     libarcsoft_ai_moon \
     libarcsoft_aiscenedetection \
     libarcsoft_beautyshot \
@@ -939,6 +944,7 @@ PRODUCT_PACKAGES += \
     libbtnv \
     libcacertclient \
     libcamera2ndk_vendor-v34 \
+    libcameradecision \
     libcamerapostproc \
     libcamxcommonutils \
     libcamxexternalformatutils \
@@ -995,7 +1001,9 @@ PRODUCT_PACKAGES += \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
+    libflare_reduction.arcsoft \
     libfmpal \
+    libfusioninterpolation.arcsoft \
     libgame_enhance \
     libgeofencing \
     libgf_hal \
@@ -1031,6 +1039,7 @@ PRODUCT_PACKAGES += \
     libkeymasterutils \
     liblbs_core \
     liblistensoundmodel2vendor \
+    liblivephotosr.arcsoft \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
@@ -1198,6 +1207,7 @@ PRODUCT_PACKAGES += \
     libril-legacy \
     librilqmimiscservices \
     librpmb \
+    libscenesegmentation.arcsoft \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -1326,6 +1336,8 @@ PRODUCT_PACKAGES += \
     vendor.libdpmframework \
     vendor.libdpmtcm \
     vendor.libmwqemiptablemgr \
+    vendor.noth.hardware.camera-V1-ndk \
+    vendor.noth.hardware.camera-service-impl \
     vendor.noth.hardware.charge-V1-ndk \
     vendor.noth.hardware.sensor.sensor_extension-V1-ndk_platform \
     vendor.qti.ImsRtpService-V1-ndk_vendor \
@@ -1561,6 +1573,7 @@ PRODUCT_PACKAGES += \
     qms-saidl.xml \
     qspa-nav.xml \
     qtiradio-saidl.xml \
+    vendor.noth.hardware.camera-service.xml \
     vendor.noth.hardware.charge-service.xml \
     vendor.noth.hardware.sensor.sensor_extension-service.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
@@ -1612,6 +1625,7 @@ PRODUCT_PACKAGES += \
     android.hardware.identity-service-qti \
     android.hardware.security.keymint-service-qti \
     qcrilNrd \
+    vendor.noth.hardware.camera-service \
     vendor.noth.hardware.charge-service \
     vendor.noth.hardware.sensor.sensor_extension-service \
     vendor.qti.camera.provider-service_64 \
