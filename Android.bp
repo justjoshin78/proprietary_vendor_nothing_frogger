@@ -23270,6 +23270,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.noth.hardware.camera-service-impl.so",
             ],
             shared_libs: [
+                "libui_shim",
                 "libc++",
                 "libcutils",
                 "liblog",
