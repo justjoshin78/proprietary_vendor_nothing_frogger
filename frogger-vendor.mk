@@ -1447,6 +1447,7 @@ PRODUCT_PACKAGES += \
     libmmrtpdecoder \
     libmmrtpencoder \
     libntf \
+    libofflineproc_jni \
     libprotobuf-cpp-full-b41 \
     libqcc \
     libqcc_file_agent_sys \
