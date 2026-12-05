@@ -928,6 +928,8 @@ PRODUCT_PACKAGES += \
     libarcsoft_tfe_super_resolution \
     libarcsoft_triple_sat.old \
     libarcsoft_triple_sat \
+    libarcsoft_triple_zoomtranslator.old \
+    libarcsoft_triple_zoomtranslator \
     libarmemlog \
     libats \
     libaudio_log_utils \
@@ -1252,6 +1254,7 @@ PRODUCT_PACKAGES += \
     libtlpd_crypto \
     libtlpd_internal \
     libtlpd_logger \
+    libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
     libubifocus \
     libubwcp \
